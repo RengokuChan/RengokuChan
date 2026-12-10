@@ -2,11 +2,9 @@
 
 > *In comp sci, with creativity.* 
 
-Passionate about systems administration, network infrastructure, and an active **CTF enjoyer** (Root-Me, Hack The Box)! 
+Passionate about systems administration, network infrastructure, cybersecurity and an active **CTF enjoyer** (Root-Me, Hack The Box)! 
 
-🎯 **Current Goals & Vision:**
-* 🌸 long-term ambition of becoming a computer science researcher and university professor in Japan.
-* 🎨 Creating an educational manga concept to introduce young minds and women to tech, programming, and cybersecurity.
+🎨 Creating an educational manga concept to introduce young minds and women to tech, programming, and cybersecurity.
 
 ---
 
